@@ -108,17 +108,17 @@
    "re": 3.41,
    "pe": 2.37,
    "gold": 0.0,
-   "cash": 0,
-   "total": 97.73
+   "cash": 2.21,
+   "total": 99.94
   },
   "equity_AS": 34.0,
   "bond_AS": 99.99,
-  "composite_AS": 40.08,
+  "composite_AS": 39.19,
   "composite_decomp": {
-   "equity": 30.86,
-   "bond": 6.26,
-   "re": 1.74,
-   "pe": 1.21,
+   "equity": 30.18,
+   "bond": 6.12,
+   "re": 1.71,
+   "pe": 1.19,
    "gold": 0.0,
    "cash": 0.0
   },
@@ -133,17 +133,17 @@
    "re": 8.26,
    "pe": 1.91,
    "gold": 0.0,
-   "cash": 0,
-   "total": 99.01
+   "cash": 1.96,
+   "total": 100.97
   },
   "equity_AS": 33.98,
   "bond_AS": 81.5,
-  "composite_AS": 44.11,
+  "composite_AS": 43.25,
   "composite_decomp": {
-   "equity": 27.63,
-   "bond": 11.34,
-   "re": 4.17,
-   "pe": 0.96,
+   "equity": 27.09,
+   "bond": 11.12,
+   "re": 4.09,
+   "pe": 0.95,
    "gold": 0.0,
    "cash": 0.0
   },
@@ -158,17 +158,17 @@
    "re": 9.85,
    "pe": 0.45,
    "gold": 0.0,
-   "cash": 0,
-   "total": 99.14
+   "cash": 0.9,
+   "total": 100.04
   },
   "equity_AS": 18.39,
   "bond_AS": 89.77,
-  "composite_AS": 55.76,
+  "composite_AS": 55.25,
   "composite_decomp": {
-   "equity": 8.94,
-   "bond": 41.62,
-   "re": 4.97,
-   "pe": 0.23,
+   "equity": 8.86,
+   "bond": 41.25,
+   "re": 4.92,
+   "pe": 0.22,
    "gold": 0.0,
    "cash": 0.0
   },
@@ -183,15 +183,15 @@
    "re": 0,
    "pe": 0,
    "gold": 0.0,
-   "cash": 0,
-   "total": 99.28
+   "cash": 0.77,
+   "total": 100.05
   },
   "equity_AS": 27.94,
   "bond_AS": 58.59,
-  "composite_AS": 55.87,
+  "composite_AS": 55.44,
   "composite_decomp": {
-   "equity": 2.48,
-   "bond": 53.39,
+   "equity": 2.46,
+   "bond": 52.98,
    "re": 0.0,
    "pe": 0.0,
    "gold": 0.0,
