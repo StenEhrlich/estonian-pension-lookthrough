@@ -58,7 +58,7 @@ luminor_equity_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_equity/I
 luminor_equity_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_equity/ISHARES_MSCI_Japan_IE00B53QDK08.csv,,2026-07-07,03/Jul/2026,,,
 luminor_equity_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_equity/ISHARES_MSCI_North_America_IE00B14X4M10.csv,,2026-07-07,03/Jul/2026,,,
 luminor_equity_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_equity/ISHARES_CORE_SP500_IE00B5BMR087.csv,,2026-07-07,03/Jul/2026,,,
-luminor_equity_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_equity/ISHARES_MSCI_Canada_IE00B52SF786.csv,,2026-07-07,03/Jul/2026,,,
+luminor_equity_holdings,,State Street SPDR (tuletatud MSCI Worldist),,data/real_holdings/2026-06-30/luminor_equity/MSCI_Canada_from_SPDR_MSCI_World.csv,,2026-09-23,30/Jun/2026,,,PARANDATUD 23.09.2026: algne fail sisaldas Euroopa fondi osalusi. Tuletatud SPDR MSCI Worldi Kanada osast.
 luminor_bond_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_bonds/ISHARES_EUR_Corp_Bond_ESG_SRI_IE00BYZTVT56.csv,,2026-07-07,03/Jul/2026,,,real; Sector+Location
 luminor_bond_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_bonds/ISHARES_EUR_HY_Corp_ESG_ParisAligned_IE000H92C4B8.csv,,2026-07-07,03/Jul/2026,,,real
 luminor_bond_holdings,,iShares,,data/real_holdings/2026-06-30/luminor_bonds/ISHARES_JPM_USD_EM_Bond_EURHedged_IE00B9M6RS56.csv,,2026-07-07,03/Jul/2026,,,real
