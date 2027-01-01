@@ -1,7 +1,7 @@
 # Estonian II-pillar pension funds — look-through holdings dataset (31.05.2026)
 
 A security-level **look-through dataset** of all actively managed Estonian second-pillar
-pension funds (SEB, Swedbank, Luminor, LHV — 18 funds) and their passive benchmarks
+pension funds (SEB, Swedbank, Luminor, LHV — 17 funds) and their passive benchmarks
 (each manager's own index fund + Tuleva's bond fund TUK00), built for the master's thesis
 *closet indexing in Estonian II-pillar pension funds* (Sten Ehrlich, TalTech, 2026).
 
@@ -17,9 +17,10 @@ these CSVs alone.
 |---|---|
 | `funds.csv` | one row per fund: code, name, manager, role (`active`/`benchmark`), benchmark code (documents the thesis pairing — the notebook assigns benchmarks itself, so alternative pairings need no dataset change), equity-coverage %, matching rule |
 | `fund_sleeves.csv` | asset-class weights per fund in % of NAV (`eq`, `bond`, `re`, `pe`, `gold`, `cash`, `total`) |
-| `holdings.csv` | every portfolio's holdings vectors: `code, vector, key, weight_pct` — active funds, the four index funds (looked through to securities) and TUK00 (~1 000 bond issuers); each (fund, vector) sums to 100 (within-sleeve renormalised) |
+| `holdings.csv` | every portfolio's holdings vectors: `code, vector, key, weight_pct` — active funds, the five index funds (looked through to securities) and TUK00 (~1 000 bond issuers); each (fund, vector) sums to 100 (within-sleeve renormalised) |
 | `sources.csv` | full citation registry: every raw source file with provider, URL, download date, as-of date, and which underlying funds it serves (`EXACT` vs `SAME`-index match) |
 | `reference_results.json` | the published equity/bond/composite Active Share per fund — the golden values any recomputation must reproduce |
+| `seb18_ajas/` | SEB 18+ on five other dates, 2022–2026 (thesis Appendix 3), see below |
 | `active_share.ipynb` | the complete calculation: loads the CSVs (locally or from raw.githubusercontent.com), computes all three Active Share measures, asserts every fund against the reference results |
 
 **Vectors** (`vector` column): `equity` (headline security-level look-through),
@@ -56,12 +57,52 @@ compared against).
   PDF subtotals; raw-file quality + sha256 provenance; consistency against independently
   adversarially-reviewed archived results). The full pipeline lives in the author's
   analysis repository; this repo publishes its finished data product.
+- **Swedbank benchmark:** Swedbank has two index funds. As in the thesis, the equity
+  benchmark of every Swedbank fund is the index fund for people born 1990–99 (`K1990`),
+  because its price history is longer. Until 2027-01-01 this repository used the other one,
+  Swedbank Pensionifond Indeks (`Ki`), which moved the results by at most 0.04 pp
+  (K1970 52.73 → 52.75, K1980 51.32 → 51.36). The `Ki` holdings remain in the dataset.
+
+## SEB 18+ over time (`seb18_ajas/`)
+
+Active Share of SEB Pensionifond 18+ on five other dates, computed with the same method
+(thesis Appendix 3). The main result, 38.2% on 31.05.2026, comes from the main dataset.
+
+| Date | Active Share (%) | Funds with unknown holdings (% of fund, counted as active) |
+|---|---|---|
+| 31.12.2022 | 18.8 | 4.5 |
+| 31.12.2023 | 28.6 | 2.9 |
+| 31.12.2024 | 19.5 | 1.9 |
+| 31.12.2025 | 30.4 | 0.0 |
+| 30.11.2026 | 41.8 | 0.0 |
+
+| File | Contents |
+|---|---|
+| `portfellid.csv` | `kuupaev` (date), `portfell` (`fond` = SEB 18+, `vordlusindeks` = benchmark), `kood` (security key), `nimi` (name), `kaal_pct` (weight, % of the whole portfolio). Each (date, portfolio) sums to 100 |
+| `alusfondid.csv` | every underlying fund: value in the SEB report, source and date of its holdings, and whether they are the fund's own (`TÄPNE`), those of a fund tracking the same index (`SAMA INDEKS`) or unknown (`TEADMATA`) |
+| `active_share_ajas.ipynb` | computes Active Share for the five dates and checks it against the thesis table |
+
+Notes:
+
+- Fund positions come from SEB's annual reports (year-ends) and the monthly investment
+  report (30.11.2026). The holdings of underlying funds are from the nearest published report,
+  usually at most five months apart. The exception is Morgan Stanley on 30.11.2026, whose
+  holdings are 11 months old (31.12.2025). Weights are not repriced.
+- Security keys are only meant for comparing the two portfolios on the same date. Part of
+  the matching is by name, so the results are approximate.
+- For 2022–2025, directly held shares and the bond, real-estate and private-equity part are
+  entered as single rows, because they do not overlap with the benchmark in this calculation.
+- In early 2024 SEB Energiline Pensionifond was merged into the fund, so 2022 and 2023
+  are not comparable with later dates.
+- Derivatives are excluded. The fund's only derivative was a long position in MSCI World
+  futures, with an underlying value of 8.1% (2022), 2.0% (2023), 6.7% (2024) and 14.2%
+  (2025) of the fund at year-end.
 
 ## Quality checks you can run yourself
 
 Run `active_share.ipynb` top to bottom (only `pandas` needed). It contains a hand-worked
 formula check and a **golden check**: the equity-sleeve, bond-sleeve, and composite
-Active Share of all 18 funds, recomputed from these CSVs, must match
+Active Share of all 17 active funds, recomputed from these CSVs, must match
 `reference_results.json` to 0.01 pp — the notebook raises if any value differs.
 Structural invariants: every (fund, vector) group in the holdings files sums to 100;
 every active fund in `funds.csv` has a benchmark whose portfolio is present.
@@ -77,7 +118,7 @@ every active fund in `funds.csv` has a benchmark whose portfolio is present.
 - **Private/unlisted assets** (private equity, real estate, forest, shareholder loans)
   have no look-through — they enter as asset-class buckets in `fund_sleeves.csv`, which is
   exactly how the composite Active Share treats them (no passive benchmark can hold them).
-- The dataset reflects **one month-end**. It is not a time series.
+- The main dataset reflects **one month-end**. Only SEB 18+ has other dates (`seb18_ajas/`).
 
 ## Disclaimer
 

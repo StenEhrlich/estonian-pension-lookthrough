@@ -201,7 +201,7 @@
  },
  "K1960": {
   "manager": "Swedbank",
-  "benchmark": "Ki",
+  "benchmark": "K1990",
   "sleeves": {
    "eq": 28.31,
    "bond": 58.81,
@@ -211,11 +211,11 @@
    "cash": 2.02,
    "total": 99.89
   },
-  "equity_AS": 49.8,
+  "equity_AS": 49.84,
   "bond_AS": 69.76,
-  "composite_AS": 64.57,
+  "composite_AS": 64.58,
   "composite_decomp": {
-   "equity": 14.12,
+   "equity": 14.13,
    "bond": 45.07,
    "re": 5.17,
    "pe": 0.22,
@@ -226,7 +226,7 @@
  },
  "K1970": {
   "manager": "Swedbank",
-  "benchmark": "Ki",
+  "benchmark": "K1990",
   "sleeves": {
    "eq": 86.8,
    "bond": 1.17,
@@ -236,11 +236,11 @@
    "cash": 1.8,
    "total": 99.85
   },
-  "equity_AS": 47.69,
+  "equity_AS": 47.72,
   "bond_AS": 100.0,
-  "composite_AS": 52.73,
+  "composite_AS": 52.75,
   "composite_decomp": {
-   "equity": 41.46,
+   "equity": 41.48,
    "bond": 6.22,
    "re": 3.88,
    "pe": 1.17,
@@ -251,7 +251,7 @@
  },
  "K1980": {
   "manager": "Swedbank",
-  "benchmark": "Ki",
+  "benchmark": "K1990",
   "sleeves": {
    "eq": 89.99,
    "bond": 0.88,
@@ -261,11 +261,11 @@
    "cash": 1.52,
    "total": 99.87
   },
-  "equity_AS": 47.66,
+  "equity_AS": 47.7,
   "bond_AS": 100.0,
-  "composite_AS": 51.32,
+  "composite_AS": 51.36,
   "composite_decomp": {
-   "equity": 42.95,
+   "equity": 42.98,
    "bond": 4.63,
    "re": 2.47,
    "pe": 1.28,
@@ -274,34 +274,9 @@
   },
   "equity_coverage_pct": 100.0
  },
- "K1990": {
-  "manager": "Swedbank",
-  "benchmark": "Ki",
-  "sleeves": {
-   "eq": 99.72,
-   "bond": 0,
-   "re": 0,
-   "pe": 0,
-   "gold": 0.0,
-   "cash": 0.19,
-   "total": 99.91
-  },
-  "equity_AS": 1.31,
-  "bond_AS": null,
-  "composite_AS": 1.31,
-  "composite_decomp": {
-   "equity": 1.31,
-   "bond": 0.0,
-   "re": 0.0,
-   "pe": 0.0,
-   "gold": 0.0,
-   "cash": 0.0
-  },
-  "equity_coverage_pct": 100.0
- },
  "K2000": {
   "manager": "Swedbank",
-  "benchmark": "Ki",
+  "benchmark": "K1990",
   "sleeves": {
    "eq": 97.89,
    "bond": 0,
@@ -311,11 +286,11 @@
    "cash": 1.18,
    "total": 100.21
   },
-  "equity_AS": 46.3,
+  "equity_AS": 46.26,
   "bond_AS": null,
-  "composite_AS": 46.37,
+  "composite_AS": 46.33,
   "composite_decomp": {
-   "equity": 45.23,
+   "equity": 45.19,
    "bond": 0.57,
    "re": 0.42,
    "pe": 0.14,
@@ -326,7 +301,7 @@
  },
  "KKONS": {
   "manager": "Swedbank",
-  "benchmark": "Ki",
+  "benchmark": "K1990",
   "sleeves": {
    "eq": 0,
    "bond": 85.31,
